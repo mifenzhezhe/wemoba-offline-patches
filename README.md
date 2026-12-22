@@ -11,6 +11,10 @@
 | V53 | 挑战模式等待战斗界面和队伍都就绪，再绑定原版切换头像 |
 | V54 | 离线角斗场进攻阵容使用玩家已装备的英雄皮肤 |
 
+## 当前版本
+
+V54 已发布为预发布版。[下载 V54 APK](https://github.com/mifenzhezhe/wemoba-offline-patches/releases/download/v54/game-adventure-v54.apk) · [开发进度与待测清单](PROGRESS.md)
+
 ## 本地构建
 
 准备 PowerShell 7、Mono.Cecil 0.11.x 的 `netstandard2.0/Mono.Cecil.dll`，以及你本地已有的 V43 APK。V43 基线的 SHA-256 为 `DB7DE22096D558EABCBFDC6F9C43016725710BEACEBD7078615A3DBBE569340C`。
@@ -21,8 +25,8 @@ pwsh -File ./Build.ps1 -BaseApk 'C:/path/game-adventure-v43.apk' -CecilDll 'C:/p
 
 默认输出 `out/game-adventure-v54-unsigned.apk`。用 `-Version 52` 可构建指定版本。若需安装，请使用 Android SDK 的签名工具和自己的本地签名密钥。
 
-仓库包含 V49–V54 的补丁。V43 基线、游戏安装包和签名材料由各维护者在本地管理。
+仓库包含 V49–V54 的补丁。V43 基线和签名材料由各维护者在本地管理。对外提供的安装包见 GitHub Releases。
 
 ## 提交改动
 
-Fork 后开分支，提交补丁和验证记录，再给本仓库的 `main` 发 PR。请在 PR 里写清基线版本、涉及的模式、复现步骤和实际测试结果。
+Fork 后从 `dev` 开分支，提交补丁和验证记录，再给本仓库的 `dev` 发 PR。请在 PR 里写清基线版本、涉及的模式、复现步骤和实际测试结果。
