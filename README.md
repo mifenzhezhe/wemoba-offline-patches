@@ -10,6 +10,7 @@
 | V52 | 普通对战敌方人机的上述属性各加 5% |
 | V53 | 挑战模式等待战斗界面和队伍都就绪，再绑定原版切换头像 |
 | V54 | 离线角斗场进攻阵容使用玩家已装备的英雄皮肤 |
+| V55 | 离线角斗场防守方人机随机非原皮皮肤、首页 10 张原版动态英雄背景冷启动轮播、解锁最高画质档与全局 60fps |
 
 ## 本地构建
 
@@ -19,9 +20,9 @@
 pwsh -File ./Build.ps1 -BaseApk 'C:/path/game-adventure-v43.apk' -CecilDll 'C:/path/Mono.Cecil.dll'
 ```
 
-默认输出 `out/game-adventure-v54-unsigned.apk`。用 `-Version 52` 可构建指定版本。若需安装，请使用 Android SDK 的签名工具和自己的本地签名密钥。
+默认输出 `out/game-adventure-v55-unsigned.apk`。用 `-Version 52` 可构建指定版本。若需安装，请使用 Android SDK 的签名工具和自己的本地签名密钥。
 
-仓库包含 V49–V54 的补丁。V43 基线、游戏安装包和签名材料由各维护者在本地管理。
+仓库包含 V49–V55 的补丁。V43 基线、游戏安装包和签名材料由各维护者在本地管理。
 
 ## 提交改动
 
